@@ -13,4 +13,5 @@ int main()
 		printf("%c",st[i]);
 		printf("\n");
 	}
+ return 0 ;
 }
