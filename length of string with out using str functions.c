@@ -10,4 +10,5 @@ int main()
 		len++;
 	}
 	printf("length of string is %d",len);
+    return 0 :
 }
