@@ -23,5 +23,5 @@ int main()
 	{
 		printf("%c",st1[i]);
 	}
-
+     return 0 ;
 }
