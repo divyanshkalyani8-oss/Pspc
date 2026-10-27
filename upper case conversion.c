@@ -11,4 +11,5 @@ int main()
 			st[i]=st[i]-32;
 	}
 	puts(st);
+  return 0 ;
 }
