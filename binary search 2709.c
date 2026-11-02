@@ -28,4 +28,4 @@ int main()
 	}
 	if(flag==0)
 		printf("element not found");
-}
+}  return 0 ;
