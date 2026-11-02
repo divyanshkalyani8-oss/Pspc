@@ -25,5 +25,5 @@ int factorial(int x)
 	{
 		f=f*i;
 	}
-	return f;
+	return 0;
 }
